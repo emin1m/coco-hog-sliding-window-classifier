@@ -1,0 +1,8 @@
+data_10_class/
+hog_features.npz
+*.zip
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.vscode/

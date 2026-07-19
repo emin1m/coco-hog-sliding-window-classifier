@@ -1,0 +1,19 @@
+Test Loss: 1.8838, Test Accuracy: 0.3206
+Classification Report:
+              precision    recall  f1-score   support
+
+    airplane       0.49      0.60      0.54      1713
+         bus       0.38      0.54      0.45      1682
+         cat       0.27      0.24      0.25      1602
+dining_table       0.20      0.04      0.07      1792
+     giraffe       0.30      0.49      0.38      1501
+  motorcycle       0.24      0.37      0.30      1642
+      person       0.22      0.18      0.19      1595
+       pizza       0.35      0.47      0.40      1676
+       train       0.38      0.27      0.32      1655
+       truck       0.26      0.26      0.26      1692
+  background       0.18      0.03      0.05      1333
+
+    accuracy                           0.32     17883
+   macro avg       0.30      0.32      0.29     17883
+weighted avg       0.30      0.32      0.29     17883
